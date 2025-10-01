@@ -3,7 +3,7 @@ This guide provides complete step-by-step instructions for loading data from Ama
 
 ## Prerequisites
 - AWS Account with S3 access
-- Snowflake Account with ACCOUNTADMIN privileges
+- Snowflake Account with `ACCOUNTADMIN` privileges
 - S3 bucket with data files
 
 ## Step 1: AWS IAM Setup
@@ -38,10 +38,10 @@ In AWS IAM Console:
 }
 ```
 
-- Replace your-bucket-name with your actual bucket name
+- Replace `your-bucket-name` with your actual bucket name
 
 - Click Next
-- Policy name: SnowflakeS3ReadAccess
+- Policy name: `SnowflakeS3ReadAccess`
 - Description: Read-only access for Snowflake to S3 bucket
 - Click Create policy
 
